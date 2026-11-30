@@ -69,11 +69,11 @@ In the four homework labs, we assume you already have this working knowledge (an
 ### During the lab: step-by-step schedule
 
 - **Arrival and seating (09:00):** When you enter the room, you will be given a random seat/place so that peer-review pairs are formed smoothly without disrupting the session.
-- **Part 1 -- Solution presentation and peer review (about 45 minutes):**
+- **Part 1 – Solution presentation and peer review (about 45 minutes):**
   - We present a solution to the homework.
   - You exchange your paper homework with your assigned peer, read their solution carefully, and write **clear, constructive, and reasoned feedback** on it (see the guidelines below). Note that you are not expected to grade your peer's work, only to give written feedback.
   - Make sure the full names and student numbers of both the author and the reviewer are written on the sheets.
-- **Part 2 -- Waterproof formalization (about 45 minutes):**
+- **Part 2 – Waterproof formalization (about 45 minutes):**
   - You work on formalizing a solution of the homework in Waterproof using the corresponding `.mv` file.
   - To help you ease into the language and focus on the mathematical reasoning, we will walk through the first part of the exercise together and leave the second part for you to work on.
   - You are welcome to try the formalization beforehand and encouraged to finish it at home after the lab, but you are expected to work on it during this part of the session. You only upload the version you have at the end of the lab (there is no need to re-upload a later version).
@@ -285,7 +285,7 @@ Using the concept of open covers (and explicitly avoiding the Bolzano–Weierstr
 
 Notes:
 
-- You cannot use the Bolzano–Weierstrass Theorem, but you still have the Heine-Borel Theorem at your disposal.
+- You cannot use the Bolzano–Weierstrass Theorem, but you still have the Heine–Borel Theorem at your disposal.
 - Provide arguments: only answering "yes", "no", or "42" is not sufficient. You may use all theorems and statements in the book, but you should clearly indicate which of them you are using.
 - Try to strive for a balance between conciseness and completeness.
 

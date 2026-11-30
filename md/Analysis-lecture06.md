@@ -89,7 +89,7 @@ Let $(x_n) \subseteq [a,b]$ be arbitrary
 
 $(x_n)$ is bounded
 
-B--W Theorem $\;\Rightarrow\; (x_n)$ has a convergent subsequence $(x_{n_k})$
+B–W Theorem $\;\Rightarrow\; (x_n)$ has a convergent subsequence $(x_{n_k})$
 
 Let $x = \lim x_{n_k}$
 
@@ -165,7 +165,7 @@ $K$ bounded $\;\Rightarrow\; (x_n)$ is bounded
 
 \pause
 
-B--W Theorem $\;\Rightarrow\;$ $(x_n)$ has a convergent subsequence
+B–W Theorem $\;\Rightarrow\;$ $(x_n)$ has a convergent subsequence
 
 \pause
 
@@ -358,7 +358,7 @@ Hence, $y_N \notin O_{x_1} \cup \dots \cup O_{x_n}$. Contradiction!
 
 ## Characterization of compact sets
 
-**Theorem (Heine--Borel):** Let $K \subseteq \mathbb{R}$
+**Theorem (Heine–Borel):** Let $K \subseteq \mathbb{R}$
 
 The following statements are equivalent:
 1. $K$ is compact
