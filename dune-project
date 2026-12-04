@@ -4,10 +4,21 @@
 
 (generate_opam_files true)
 
-(name waterproof-analysis)
+(name waterproof-rug)
+
+(source
+ (github impermeable/analysis-rug))
+
+(license LGPL-2.1-or-later)
+
+(maintainers "Marcello Seri <marcello.seri@gmail.com>")
+(authors "Marcello Seri" "Fionn Donoghue")
 
 (package
- (name waterproof-analysis)
- (synopsis "Formalized real analysis with Waterproof")
+ (name waterproof-rug)
+ (synopsis "Formalized RUG real analysis class from with Waterproof")
  (authors "Fionn Donoghue" "Marcello Seri")
- (depends rocq-core rocq-stdlib (rocq-waterproof (>= 3.1.1+9.0))))
+ (depends
+  (rocq-core (and (>= 9.0) (< 9.1)))
+  rocq-stdlib
+  (rocq-waterproof (>= 3.1.1+9.0))))
